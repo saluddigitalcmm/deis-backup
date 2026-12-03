@@ -1,7 +1,7 @@
-Fecha: 2026-12-02 10:01:44
+Fecha: 2026-12-03 11:19:15
 Archivo: AtencionesUrgencia2026.zip
 Año: 2026
-Tamaño: 51922662 bytes
+Tamaño: 52082602 bytes
 Origen: DEIS
 URL origen: https://repositoriodeis.minsal.cl/SistemaAtencionesUrgencia/AtencionesUrgencia2026.zip
 Respaldo GitHub: saluddigitalcmm/deis-backup
